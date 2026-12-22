@@ -131,7 +131,7 @@ python database/init_db.py
 ### Step 8: Run the application
 
 ```bash
-python app.py
+streamlit run app.py
 ```
 ## 🎯 Project Objective
 
