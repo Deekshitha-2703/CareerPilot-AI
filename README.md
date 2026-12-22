@@ -133,6 +133,19 @@ python database/init_db.py
 ```bash
 streamlit run app.py
 ```
+## 📸 Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### 2. Resume Update
+![Resume Update](screenshots/Resume_update.png)
+
+### 3. Career Roadmap
+![Career Roadmap](screenshots/Road_map.png)
+
+### 4. Mock Interview
+![Mock Interview](screenshots/Mock_interview.png)
 ## 🎯 Project Objective
 
 The main objective of CareerPilot AI is to simplify the job preparation process by combining resume evaluation, ATS optimization, career recommendations, and interview preparation into a single platform.
