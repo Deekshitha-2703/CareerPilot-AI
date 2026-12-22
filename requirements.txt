@@ -7,3 +7,4 @@ google-generativeai
 numpy
 PyPDF2
 fpdf
+python-dotenv
